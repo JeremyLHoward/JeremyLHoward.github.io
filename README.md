@@ -18,10 +18,23 @@
 
 ## ✨ Key Features
 
-* **Feature One:** Briefly describe the core benefit and what problem it solves.
-* **Feature Two:** Highlight performance, ease of use, or unique capabilities.
-* **Feature Three:** Mention integrations, extensibility, or built-in tooling.
-* **Feature Four:** Note cross-platform support, zero-config setup, or security.
+- **Real InDesign text** in named paragraph, character, table, cell, and object styles
+- **Native InDesign table of contents** built from imported headings, with page numbers and PDF bookmarks
+- **Real InDesign footnotes** that renumber themselves and move with the text
+- **Native tables**, with header rows, column alignment, and columns sized to their content
+- **Native lists**: bulleted, numbered, and nested, with numbering that keeps working when you edit
+- **Emoji support**, in color, including GitHub shortcodes like `:rocket:`
+- **Working hyperlinks**, including links that jump to a heading in the document
+- **Task lists as real check boxes** your reader can tick in an interactive PDF
+- **Images** placed from local files or downloaded from the web, badges included
+- **Block quotes, the five GitHub callouts**, each with its own bar and styles
+- **Summary and Details Support** stylized blocks that represent \<Summary> and \<Details> tags
+- **The HTML that real README files use**: line breaks, subscripts, key names, highlights, centered blocks, and more
+- **Pages taken care of**: pages get automatically added as the text needs them
+- **100% Self Contained** ll supporting documents are automatically generated. This will even create a new document to import into if you don't have one open!
+- **An import report** that names every issue and the page it's on, and saves to a text file
+- **Your styles, your look**: edit one styles document and every import follows it
+- **Cross Platform** tested on MacOS and Windows
 
 ---
 
