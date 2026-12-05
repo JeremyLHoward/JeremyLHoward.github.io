@@ -1,16 +1,13 @@
 <div align="center">
 
-# Marvelous Markdown Importer
-
-**Turn any Markdown file into a native InDesign document, with real styles, tables, footnotes, and links, in one click.**
-
-[![Build Status](https://shields.io)]()
-[![Version](https://shields.io)]()
-[![License](https://shields.io)]()
-
-[Live Demo](#) • [Documentation](./docs/README.md) • [Syntax Guide](./docs/syntax.md) • [Report Bug](#)
-
-![Project Banner or Screenshot](https://placeholder.com)
+  # Marvelous Markdown Importer
+  
+  **Turn any Markdown file into a native InDesign document, with real styles, tables, footnotes, and links, in one click.**
+  [![Build Status](https://shields.io)]()
+  [![Version](https://shields.io)]()
+  [![License](https://shields.io)]()
+  [Live Demo](#) • [Documentation](./docs/README.md) • [Syntax Guide](./docs/syntax.md) • [Report Bug](#)
+  ![Project Banner or Screenshot](https://placeholder.com)
 
 </div>
 
