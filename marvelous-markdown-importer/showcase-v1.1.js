@@ -1,7 +1,7 @@
 //========================================================================================================
-//-- MARVELOUS MARKDOWN IMPORTER SHOWCASE | VERSION 1.0
+//-- MARVELOUS MARKDOWN IMPORTER SHOWCASE | VERSION 1.1
 //-- OVERVIEW: Browse six feature images and inspect a screenshot in an accessible native dialog.
-//-- FUNCTION OUTLINE: showSlide, setZoom, openLightbox; thumbnail, keyboard, and touch handlers.
+//-- FUNCTION OUTLINE: showSlide, setZoom, openLightbox; side controls, thumbnails, keyboard, and touch.
 //-- NOTES: No automatic playback. Without JavaScript, images remain ordinary new-tab links.
 //========================================================================================================
 
@@ -96,7 +96,7 @@
     });
 
     //-- Browse without moving focus away from the active control.
-    controls.querySelectorAll('[data-step]').forEach((button) => {
+    carousel.querySelectorAll('[data-step]').forEach((button) => {
         button.addEventListener('click', () => showSlide(currentIndex + Number(button.dataset.step)));
     });
 
@@ -153,5 +153,6 @@
     showSlide(0);
     controls.hidden   = false;
     thumbnails.hidden = false;
+    carousel.querySelectorAll('.side-control').forEach((button) => { button.hidden = false; });
     carousel.classList.add('is-ready');
 })();

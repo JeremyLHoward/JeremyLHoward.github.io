@@ -1,4 +1,4 @@
-/* Marvelous Markdown Importer project page | Version 1.0 */
+/* Marvelous Markdown Importer project page | Version 1.2 */
 .project-hero { background: var(--panel); color: var(--sheet); padding: 4.5rem 0 3.5rem; border-bottom: 5px solid var(--yellow); }
 .project-hero .eyebrow { color: var(--yellow); }
 .project-hero h1 { font-size: clamp(3.5rem, 8vw, 6.5rem); text-transform: none; line-height: 1; }
@@ -68,3 +68,35 @@ body.modal-open { overflow: hidden; }
     .control { padding: .5rem .65rem; font-size: .9rem; }
     .lightbox-toolbar { align-items: start; }
 }
+
+/* Place navigation beside the image, clear of screenshot content. */
+.carousel.is-ready .slide-media {
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr) 3rem;
+    align-items: center;
+    gap: .75rem;
+}
+.side-control {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border: 1px solid var(--panel);
+    border-radius: 50%;
+    background: var(--panel);
+    color: var(--yellow);
+    box-shadow: 0 2px 6px #00000018;
+}
+.side-control span { font-family: Arial, sans-serif; font-size: 2.5rem; line-height: 1; transform: translateY(-2px); }
+.side-control:hover { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
+.side-control:active { transform: scale(.96); }
+.carousel.is-ready figcaption { margin: 0 3.75rem; }
+@media (max-width: 46rem) {
+    .carousel.is-ready .slide-media { grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem; gap: .35rem; }
+    .side-control { width: 2.75rem; height: 2.75rem; }
+    .carousel.is-ready figcaption { margin: .75rem 0 0; border-top: 1px solid var(--rule); }
+}
+
+/* Repeat the release action after the supporting resources. */
+.bottom-download { padding-bottom: 3.5rem; }
