@@ -8,304 +8,43 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
-<style>
-    :root {
-        --paper:   #f6f7f8;
-        --sheet:   #ffffff;
-        --ink:     #15171c;
-        --soft:    #555b66;
-        --rule:    #d5d9de;
-        --cyan:    #00a0dc;
-        --magenta: #e2007a;
-        --yellow:  #ffd200;
-        --mark:    28px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { -webkit-text-size-adjust: 100%; }
-
-    body {
-        margin: 0;
-        background: var(--paper);
-        color: var(--ink);
-        font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
-        font-size: 1.0625rem;
-        line-height: 1.55;
-    }
-
-    a { color: inherit; }
-
-    a:focus-visible,
-    .button:focus-visible {
-        outline: 3px solid var(--cyan);
-        outline-offset: 3px;
-    }
-
-    .wrap {
-        max-width: 60rem;
-        margin: 0 auto;
-        padding: 0 1.5rem;
-    }
-
-    /* the printer's color bar: the one decorative element on the page */
-    .colorbar {
-        display: flex;
-        height: 14px;
-    }
-    .colorbar span { flex: 1; }
-    .colorbar .c  { background: var(--cyan); }
-    .colorbar .m  { background: var(--magenta); }
-    .colorbar .y  { background: var(--yellow); }
-    .colorbar .k  { background: var(--ink); }
-    .colorbar .k7 { background: #4a4e57; }
-    .colorbar .k4 { background: #8d929b; }
-    .colorbar .k2 { background: #c6cad0; }
-
-    /* the masthead sits on a trimmed sheet, with crop marks at its corners */
-    .masthead {
-        padding: 4.5rem 0 3.5rem;
-    }
-    .sheet {
-        position: relative;
-        background: var(--sheet);
-        padding: 3rem 3rem 2.75rem;
-    }
-    .crop {
-        position: absolute;
-        width: var(--mark);
-        height: var(--mark);
-        pointer-events: none;
-    }
-    .crop::before,
-    .crop::after {
-        content: '';
-        position: absolute;
-        background: var(--ink);
-    }
-    .crop::before { width: 1px; height: 18px; }
-    .crop::after  { width: 18px; height: 1px; }
-
-    .crop.tl { top: calc(var(--mark) * -1); left: calc(var(--mark) * -1); }
-    .crop.tl::before { right: 0; top: 0; }
-    .crop.tl::after  { bottom: 0; left: 0; }
-
-    .crop.tr { top: calc(var(--mark) * -1); right: calc(var(--mark) * -1); }
-    .crop.tr::before { left: 0; top: 0; }
-    .crop.tr::after  { bottom: 0; right: 0; }
-
-    .crop.bl { bottom: calc(var(--mark) * -1); left: calc(var(--mark) * -1); }
-    .crop.bl::before { right: 0; bottom: 0; }
-    .crop.bl::after  { top: 0; left: 0; }
-
-    .crop.br { bottom: calc(var(--mark) * -1); right: calc(var(--mark) * -1); }
-    .crop.br::before { left: 0; bottom: 0; }
-    .crop.br::after  { top: 0; right: 0; }
-
-    .register {
-        position: absolute;
-        top: 3rem;
-        right: 3rem;
-        width: 4.5rem;
-        height: 4.5rem;
-        color: var(--ink);
-    }
-
-    h1 {
-        margin: 0;
-        font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-        font-weight: 700;
-        font-size: clamp(3.25rem, 11vw, 7rem);
-        line-height: 0.92;
-        letter-spacing: -0.01em;
-        text-transform: uppercase;
-    }
-    .tagline {
-        margin: 1.1rem 0 0;
-        font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-        font-weight: 600;
-        font-size: clamp(1.5rem, 3.6vw, 2.125rem);
-        line-height: 1.1;
-    }
-    .lead {
-        max-width: 34rem;
-        margin: 1.25rem 0 0;
-        color: var(--soft);
-    }
-    .elsewhere {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem 1.75rem;
-        margin: 1.75rem 0 0;
-        padding: 0;
-        list-style: none;
-        font-weight: 500;
-    }
-    .elsewhere a {
-        text-decoration-thickness: 2px;
-        text-underline-offset: 4px;
-        text-decoration-color: var(--yellow);
-    }
-    .elsewhere a:hover { text-decoration-color: var(--ink); }
-
-    /* the downloads */
-    main.wrap { padding-bottom: 4rem; }
-
-    .group { margin-top: 3rem; }
-    .group:first-child { margin-top: 0; }
-
-    h2 {
-        margin: 0;
-        padding-bottom: 0.6rem;
-        border-bottom: 2px solid var(--ink);
-        font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
-        font-weight: 600;
-        font-size: 1.75rem;
-        line-height: 1.15;
-    }
-
-    .list {
-        margin: 0;
-        padding: 0;
-        list-style: none;
-    }
-    .item {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) 11rem auto;
-        gap: 0.5rem 2rem;
-        align-items: start;
-        padding: 1.4rem 0;
-        border-bottom: 1px solid var(--rule);
-    }
-    h3 {
-        margin: 0;
-        font-size: 1.25rem;
-        font-weight: 600;
-        line-height: 1.3;
-    }
-    .description {
-        max-width: 32rem;
-        margin: 0.3rem 0 0;
-        color: var(--soft);
-    }
-    .facts {
-        margin: 0.15rem 0 0;
-        font-size: 0.9375rem;
-        line-height: 1.45;
-    }
-    .facts div { margin: 0; }
-    .facts dt {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        overflow: hidden;
-        clip-path: inset(50%);
-        white-space: nowrap;
-    }
-    .facts dd { margin: 0; }
-    .facts .made-for { font-weight: 600; }
-    .facts .muted    { color: var(--soft); }
-
-    .actions {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-end;
-        gap: 0.55rem;
-    }
-    .button {
-        display: inline-block;
-        padding: 0.6rem 1.15rem;
-        background: var(--ink);
-        color: #fff;
-        font-weight: 600;
-        text-decoration: none;
-        white-space: nowrap;
-    }
-    .button:hover {
-        background: var(--yellow);
-        color: var(--ink);
-    }
-    .details {
-        font-size: 0.9375rem;
-        font-weight: 500;
-        white-space: nowrap;
-    }
-
-    .notice {
-        padding: 1.4rem 0;
-        color: var(--soft);
-    }
-
-    footer {
-        border-top: 1px solid var(--rule);
-        padding: 1.75rem 0 2.5rem;
-        color: var(--soft);
-        font-size: 0.9375rem;
-    }
-    footer p { margin: 0; }
-
-    @media (max-width: 46rem) {
-        :root { --mark: 18px; }
-        .masthead { padding: 3rem 0 2.5rem; }
-        .sheet { padding: 2rem 1.5rem; }
-        .register { display: none; }
-        .crop::before { height: 12px; }
-        .crop::after  { width: 12px; }
-        .item {
-            grid-template-columns: minmax(0, 1fr);
-            gap: 0.75rem;
-        }
-        .facts {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0 1rem;
-        }
-        .actions {
-            flex-direction: row;
-            align-items: center;
-            gap: 1.25rem;
-        }
-    }
-</style>
+<link rel="stylesheet" href="brand-v1.2.css">
+<style>.tool-title { text-decoration: none; } .tool-title:hover { color: var(--yellow); text-decoration: underline; }</style>
 </head>
 <body>
 
-<div class="colorbar" aria-hidden="true">
-    <span class="c"></span><span class="m"></span><span class="y"></span><span class="k"></span>
-    <span class="k7"></span><span class="k4"></span><span class="k2"></span>
-    <span class="c"></span><span class="m"></span><span class="y"></span><span class="k"></span>
-</div>
-
-<header class="masthead">
-    <div class="wrap">
-        <div class="sheet">
-            <span class="crop tl" aria-hidden="true"></span>
-            <span class="crop tr" aria-hidden="true"></span>
-            <span class="crop bl" aria-hidden="true"></span>
-            <span class="crop br" aria-hidden="true"></span>
-
-            <svg class="register" viewBox="0 0 72 72" aria-hidden="true">
-                <circle cx="36" cy="36" r="20" fill="none" stroke="currentColor" stroke-width="1.5"/>
-                <circle cx="36" cy="36" r="8" fill="currentColor"/>
-                <path d="M36 0v72M0 36h72" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M36 28v16M28 36h16" stroke="#fff" stroke-width="1.5"/>
-            </svg>
-
-            <h1>Jeremy Howard</h1>
-            <p class="tagline">Efficient by design.</p>
-            <p class="lead">Free scripts and tools for people who produce documents for a living. Download what you need, and tell me how it goes.</p>
+<header class="site-header">
+    <div class="wrap header-row">
+        <div class="identity"><strong>Jeremy Howard</strong><span>Publishing automation</span></div>
+        <nav aria-label="Elsewhere">
             <ul class="elsewhere">
-                <li><a href="https://github.com/JeremyLHoward">GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/HowardDesigns/">LinkedIn</a></li>
+                <li><a href="https://github.com/JeremyLHoward" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                <li><a href="https://www.linkedin.com/in/HowardDesigns/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
             </ul>
-        </div>
+        </nav>
     </div>
 </header>
 
+<section class="masthead" aria-labelledby="site-title">
+    <div class="wrap hero-content">
+        <p class="eyebrow">Automation / Education / Innovation</p>
+        <h1 id="site-title"><span>Think in rules.</span><span class="accent">Not repetition.</span></h1>
+        <p class="lead">Free scripts and tools for people who produce documents for a living. Less repetitive work. More room for the work that matters.</p>
+    </div>
+    <svg class="flow" viewBox="0 0 1440 190" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M-60 40C180 190 300 -40 570 90S1000 145 1500 55" stroke="#246797" stroke-width="5"/>
+        <path d="M-60 70C220 -50 330 210 650 110S1100 65 1500 100" stroke="#b9521b" stroke-width="3"/>
+        <path d="M-60 115C200 -30 400 170 720 115S1130 80 1500 125" stroke="#786590" stroke-width="2"/>
+        <path d="M-60 20C260 200 400 30 750 135S1200 70 1500 80" stroke="#246797" stroke-width="2" opacity=".5"/>
+        <path d="M-60 140C240 20 420 100 780 140S1200 100 1500 150" stroke="#d69b20" stroke-width="3"/>
+    </svg>
+</section>
+
 <main class="wrap" id="downloads">
+    <div class="collection-intro"><strong>The script library</strong><p>Choose a tool. Explore the guide. Make it part of your workflow.</p></div>
     <noscript>
         <p class="notice">This list needs JavaScript. You can also find every download on
-        <a href="https://github.com/JeremyLHoward">GitHub</a>.</p>
+        <a href="https://github.com/JeremyLHoward" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
     </noscript>
 </main>
 
@@ -315,18 +54,26 @@
     </div>
 </footer>
 
-<script src="scripts.js"></script>
+<script src="scripts-v1.2.js"></script>
 <script>
     //-- ==================================================================================================
-    //-- BUILDS THE PAGE FROM THE LIST IN scripts.js
+    //-- SITE BEHAVIOR | VERSION 1.2
+    //-- OVERVIEW: Build the tool library from scripts-v1.2.js; open every link in a new tab.
+    //-- FUNCTION OUTLINE: make, makeFact, makeItem, buildDownloads.
+    //-- NOTES: Maintain download information in scripts-v1.2.js. No external runtime is required.
     //-- ==================================================================================================
 
     //-- make an element with a class and, optionally, text
     const make = (tag, className, text) => {
         const element = document.createElement(tag);
 
-        if ( className ) element.className = className;
-        if ( text ) element.textContent = text;
+        if (tag === 'a') {
+            element.target = '_blank';
+            element.rel    = 'noopener noreferrer';
+        }
+
+        if (className) element.className = className;
+        if (text) element.textContent = text;
 
         return element;
     };
@@ -347,20 +94,38 @@
         const about   = make('div');
         const facts   = make('dl', 'facts');
         const actions = make('div', 'actions');
-        const button  = make('a', 'button', 'Download');
+        const button  = make('a', 'button', item.page ? 'Check it out' : 'Download');
 
-        about.appendChild(make('h3', '', item.name));
+        const heading = make('h3');
+
+        if (item.page) {
+            const title = make('a', 'tool-title', item.name);
+
+            title.href = item.page;
+            heading.appendChild(title);
+        } else {
+            heading.textContent = item.name;
+        }
+
+        about.appendChild(heading);
         about.appendChild(make('p', 'description', item.description));
 
-        if ( item.madeFor )   facts.appendChild(makeFact('Made for', item.madeFor, 'made-for'));
-        if ( item.platforms ) facts.appendChild(makeFact('Runs on', item.platforms, 'muted'));
-        if ( item.version )   facts.appendChild(makeFact('Version', 'Version ' + item.version, 'muted'));
+        if (item.madeFor)   facts.appendChild(makeFact('Made for', item.madeFor, 'made-for'));
+        if (item.platforms) facts.appendChild(makeFact('Runs on', item.platforms, 'muted'));
+        if (item.version)   facts.appendChild(makeFact('Version', 'Version ' + item.version, 'muted'));
 
-        button.href = item.download;
-        button.setAttribute('aria-label', 'Download ' + item.name);
+        button.href = item.page || item.download;
+        button.setAttribute('aria-label', (item.page ? 'Explore ' : 'Download ') + item.name);
         actions.appendChild(button);
 
-        if ( item.details ) {
+        if (item.page) {
+            const download = make('a', 'details', 'Download');
+
+            download.href = item.download;
+            actions.appendChild(download);
+        }
+
+        if (item.details) {
             const details = make('a', 'details', 'Read the guide');
 
             details.href = item.details;
@@ -379,8 +144,8 @@
         const main   = document.getElementById('downloads');
         const groups = (typeof downloadGroups === 'undefined' ? [] : downloadGroups).filter((group) => group.items && group.items.length);
 
-        if ( !groups.length ) {
-            main.appendChild(make('p', 'notice', 'Nothing is listed yet. Add a download to scripts.js and it will appear here.'));
+        if (!groups.length) {
+            main.appendChild(make('p', 'notice', 'New tools are on the way. Visit GitHub to explore the latest projects.'));
             return;
         }
 
