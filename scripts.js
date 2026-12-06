@@ -1,0 +1,68 @@
+//-- ======================================================================================================
+//-- THE LIST OF DOWNLOADS
+//-- ======================================================================================================
+//-- This is the only file you need to edit to add, remove, or change a download.
+//-- Each group becomes a heading on the page, and each item becomes one row under it.
+//
+//   name         what the tool is called
+//   description  one or two plain sentences on what it does
+//   madeFor      the app or language it runs in, such as 'InDesign'
+//   platforms    where it runs, such as 'macOS and Windows'
+//   version      optional; leave as '' to show nothing
+//   download     the address the Download button opens
+//   details      optional; the address of a readme, guide, or repository; leave as '' for no link
+//
+//-- To host a file on this site, put it in the "downloads" folder and use an address
+//   such as 'downloads/My_Script.jsx'.
+
+const downloadGroups = [
+    {
+        title: 'InDesign scripts',
+        items: [
+            {
+                name:        'Marvelous Markdown Importer',
+                description: 'Imports a Markdown file as real, styled InDesign text: native tables, lists, '
+                           + 'footnotes, hyperlinks, a table of contents, and color emoji.',
+                madeFor:     'InDesign',
+                platforms:   'macOS and Windows',
+                version:     '1.0.0',
+                download:    'https://github.com/JeremyLHoward/Marvelous-Markdown-Importer/releases/latest',
+                details:     'https://github.com/JeremyLHoward/Marvelous-Markdown-Importer#readme'
+            },
+            {
+                name:        'GREP Style Report',
+                description: 'Reports on the GREP styles in a document. (Replace this with your own description.)',
+                madeFor:     'InDesign',
+                platforms:   'macOS and Windows',
+                version:     '',
+                download:    'https://github.com/JeremyLHoward/Public-Scripts',
+                details:     ''
+            },
+            {
+                name:        'Copy Nested GREP Styles',
+                description: 'Copies nested and GREP styles from one paragraph style to another. '
+                           + '(Replace this with your own description.)',
+                madeFor:     'InDesign',
+                platforms:   'macOS and Windows',
+                version:     '',
+                download:    'https://github.com/JeremyLHoward/Public-Scripts',
+                details:     ''
+            }
+        ]
+    },
+    {
+        title: 'For script writers',
+        items: [
+            {
+                name:        'ES3 Polyfills for ExtendScript',
+                description: 'Adds the modern JavaScript methods that ExtendScript is missing, '
+                           + 'so scripts can use them safely.',
+                madeFor:     'ExtendScript',
+                platforms:   'Any Adobe app',
+                version:     '',
+                download:    'https://github.com/JeremyLHoward/extendscript-es3-polyfills',
+                details:     ''
+            }
+        ]
+    }
+];
