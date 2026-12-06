@@ -1,0 +1,70 @@
+/* Marvelous Markdown Importer project page | Version 1.0 */
+.project-hero { background: var(--panel); color: var(--sheet); padding: 4.5rem 0 3.5rem; border-bottom: 5px solid var(--yellow); }
+.project-hero .eyebrow { color: var(--yellow); }
+.project-hero h1 { font-size: clamp(3.5rem, 8vw, 6.5rem); text-transform: none; line-height: 1; }
+.project-hero h1 span { color: var(--yellow); font-size: .72em; margin-top: .2em; }
+.project-lead { font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.3; margin: 1.75rem 0 1rem; }
+.project-description { color: var(--panel-text); max-width: 43rem; margin: 0; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-top: 2rem; }
+.project-hero a:focus-visible { outline-color: var(--yellow); }
+.project-facts { display: flex; flex-wrap: wrap; list-style: none; gap: .6rem 1.6rem; padding: 0; margin: 1.75rem 0 0; color: var(--panel-text); font-size: .9rem; }
+.showcase { padding-top: 3.5rem; padding-bottom: 3rem; }
+.section-heading { display: flex; justify-content: space-between; gap: 2rem; align-items: end; margin-bottom: 1.5rem; }
+.section-heading .eyebrow, .workflow .eyebrow, .resources .eyebrow { margin-bottom: .6rem; }
+.section-heading h2 { margin: 0; }
+.section-heading > p { max-width: 23rem; margin: 0; color: var(--soft); }
+.slide { margin: 0 0 2rem; }
+.slide[hidden], [hidden] { display: none !important; }
+.image-link { display: block; background: #121212; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+.image-link img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+.image-link:hover { outline: 2px solid var(--orange); }
+figcaption { background: var(--sheet); padding: 1.5rem 1.75rem; border: 1px solid var(--rule); border-top: 0; }
+figcaption h3 { font-size: 1.4rem; }
+figcaption p { margin: .5rem 0 0; color: var(--soft); }
+.carousel.is-ready .slide { margin-bottom: 0; }
+.carousel:focus-visible { outline: 3px solid var(--blue); outline-offset: 6px; }
+.carousel-controls { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1rem 0; }
+.carousel-controls p { margin: 0; text-align: center; font-size: .95rem; color: var(--soft); }
+button { font: inherit; cursor: pointer; }
+.control { border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); padding: .5rem .9rem; border-radius: 3px; }
+.control:hover { background: #eae4da; }
+button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.thumbs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .6rem; }
+.thumb { border: 2px solid transparent; background: transparent; border-radius: 3px; padding: 3px; color: var(--soft); font-size: .875rem; line-height: 1.25; text-align: left; }
+.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; border-radius: 2px; margin-bottom: .45rem; }
+.thumb[aria-current="true"] { border-color: var(--blue); color: var(--blue); font-weight: 600; background: var(--sheet); }
+.workflow, .resources { border-top: 1px solid var(--rule); padding-top: 2.5rem; padding-bottom: 3rem; display: grid; grid-template-columns: 1fr 1.25fr; gap: 3rem; }
+.workflow p, .resources p { color: var(--soft); }
+.steps { margin: 0; padding-left: 1.5rem; }
+.steps li { margin-bottom: 1.5rem; padding-left: .5rem; }
+.steps li::marker { color: var(--orange); font-weight: 600; }
+.steps p { margin: .4rem 0 0; }
+.resource-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.resource-links a { display: flex; flex-direction: column; gap: .4rem; padding: 1.25rem; background: var(--sheet); border: 1px solid var(--rule); text-decoration: none; }
+.resource-links a:hover { border-color: var(--blue); }
+.resource-links strong { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
+.resource-links span { color: var(--soft); font-size: .9rem; }
+.lightbox { width: min(96vw, 1600px); max-width: none; max-height: 95dvh; border: 1px solid var(--rule); border-radius: 5px; background: var(--paper); padding: 1rem; }
+.lightbox::backdrop { background: #090b10e8; }
+.lightbox-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.lightbox-toolbar h2 { font-size: 1.4rem; margin: 0; text-transform: none; }
+.lightbox-toolbar h2::after { display: none; }
+.lightbox-toolbar > div { display: flex; gap: .5rem; }
+.lightbox-image { overflow: auto; max-height: 73dvh; background: #101010; overscroll-behavior: contain; }
+.lightbox-image img { display: block; width: 100%; height: auto; }
+.lightbox-image.is-zoomed img { width: auto; max-width: none; }
+.lightbox > p { font-size: .875rem; color: var(--soft); margin: .75rem 0 0; }
+body.modal-open { overflow: hidden; }
+@media (max-width: 46rem) {
+    .project-hero { padding: 3rem 0 2.5rem; }
+    .section-heading { display: block; }
+    .section-heading > p { margin-top: 1rem; }
+    .thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    figcaption { padding: 1.25rem; }
+    .workflow, .resources { grid-template-columns: 1fr; gap: 1rem; }
+    .resource-links { grid-template-columns: 1fr; }
+    .carousel-controls { gap: .4rem; }
+    .carousel-controls p { font-size: .875rem; }
+    .control { padding: .5rem .65rem; font-size: .9rem; }
+    .lightbox-toolbar { align-items: start; }
+}

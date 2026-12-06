@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeremy Howard: free scripts and tools</title>
+<meta name="description" content="Free scripts and tools by Jeremy Howard for people who produce documents for a living.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="brand-v1.2.css">
+<style>.tool-title { text-decoration: none; } .tool-title:hover { color: var(--yellow); text-decoration: underline; }</style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="wrap header-row">
+        <div class="identity"><strong>Jeremy Howard</strong><span>Publishing automation</span></div>
+        <nav aria-label="Elsewhere">
+            <ul class="elsewhere">
+                <li><a href="https://github.com/JeremyLHoward" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                <li><a href="https://www.linkedin.com/in/HowardDesigns/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="masthead" aria-labelledby="site-title">
+    <div class="wrap hero-content">
+        <p class="eyebrow">Automation / Education / Innovation</p>
+        <h1 id="site-title"><span>Think in rules.</span><span class="accent">Not repetition.</span></h1>
+        <p class="lead">Free scripts and tools for people who produce documents for a living. Less repetitive work. More room for the work that matters.</p>
+    </div>
+    <svg class="flow" viewBox="0 0 1440 190" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M-60 40C180 190 300 -40 570 90S1000 145 1500 55" stroke="#246797" stroke-width="5"/>
+        <path d="M-60 70C220 -50 330 210 650 110S1100 65 1500 100" stroke="#b9521b" stroke-width="3"/>
+        <path d="M-60 115C200 -30 400 170 720 115S1130 80 1500 125" stroke="#786590" stroke-width="2"/>
+        <path d="M-60 20C260 200 400 30 750 135S1200 70 1500 80" stroke="#246797" stroke-width="2" opacity=".5"/>
+        <path d="M-60 140C240 20 420 100 780 140S1200 100 1500 150" stroke="#d69b20" stroke-width="3"/>
+    </svg>
+</section>
+
+<main class="wrap" id="downloads">
+    <div class="collection-intro"><strong>The script library</strong><p>Choose a tool. Explore the guide. Make it part of your workflow.</p></div>
+    <noscript>
+        <p class="notice">This list needs JavaScript. You can also find every download on
+        <a href="https://github.com/JeremyLHoward" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+    </noscript>
+</main>
+
+<footer>
+    <div class="wrap">
+        <p>Free to use. Each download carries its own license. &copy; <span id="year">2026</span> Jeremy Howard.</p>
+    </div>
+</footer>
+
+<script src="scripts-v1.2.js"></script>
+<script>
+    //-- ==================================================================================================
+    //-- SITE BEHAVIOR | VERSION 1.2
+    //-- OVERVIEW: Build the tool library from scripts-v1.2.js; open every link in a new tab.
+    //-- FUNCTION OUTLINE: make, makeFact, makeItem, buildDownloads.
+    //-- NOTES: Maintain download information in scripts-v1.2.js. No external runtime is required.
+    //-- ==================================================================================================
+
+    //-- make an element with a class and, optionally, text
+    const make = (tag, className, text) => {
+        const element = document.createElement(tag);
+
+        if (tag === 'a') {
+            element.target = '_blank';
+            element.rel    = 'noopener noreferrer';
+        }
+
+        if (className) element.className = className;
+        if (text) element.textContent = text;
+
+        return element;
+    };
+
+    //-- one labelled fact; the label is read by screen readers and hidden on screen
+    const makeFact = (label, value, className) => {
+        const row = make('div');
+
+        row.appendChild(make('dt', '', label));
+        row.appendChild(make('dd', className, value));
+
+        return row;
+    };
+
+    //-- one row of the list
+    const makeItem = (item) => {
+        const row     = make('li', 'item');
+        const about   = make('div');
+        const facts   = make('dl', 'facts');
+        const actions = make('div', 'actions');
+        const button  = make('a', 'button', item.page ? 'Check it out' : 'Download');
+
+        const heading = make('h3');
+
+        if (item.page) {
+            const title = make('a', 'tool-title', item.name);
+
+            title.href = item.page;
+            heading.appendChild(title);
+        } else {
+            heading.textContent = item.name;
+        }
+
+        about.appendChild(heading);
+        about.appendChild(make('p', 'description', item.description));
+
+        if (item.madeFor)   facts.appendChild(makeFact('Made for', item.madeFor, 'made-for'));
+        if (item.platforms) facts.appendChild(makeFact('Runs on', item.platforms, 'muted'));
+        if (item.version)   facts.appendChild(makeFact('Version', 'Version ' + item.version, 'muted'));
+
+        button.href = item.page || item.download;
+        button.setAttribute('aria-label', (item.page ? 'Explore ' : 'Download ') + item.name);
+        actions.appendChild(button);
+
+        if (item.page) {
+            const download = make('a', 'details', 'Download');
+
+            download.href = item.download;
+            actions.appendChild(download);
+        }
+
+        if (item.details) {
+            const details = make('a', 'details', 'Read the guide');
+
+            details.href = item.details;
+            details.setAttribute('aria-label', 'Read the guide for ' + item.name);
+            actions.appendChild(details);
+        }
+
+        row.appendChild(about);
+        row.appendChild(facts);
+        row.appendChild(actions);
+
+        return row;
+    };
+
+    const buildDownloads = () => {
+        const main   = document.getElementById('downloads');
+        const groups = (typeof downloadGroups === 'undefined' ? [] : downloadGroups).filter((group) => group.items && group.items.length);
+
+        if (!groups.length) {
+            main.appendChild(make('p', 'notice', 'New tools are on the way. Visit GitHub to explore the latest projects.'));
+            return;
+        }
+
+        groups.forEach((group) => {
+            const section = make('section', 'group');
+            const list    = make('ul', 'list');
+
+            section.appendChild(make('h2', '', group.title));
+            group.items.forEach((item) => list.appendChild(makeItem(item)));
+            section.appendChild(list);
+            main.appendChild(section);
+        });
+    };
+
+    buildDownloads();
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
