@@ -54,23 +54,18 @@
     </div>
 </footer>
 
-<script src="scripts-v1.2.js"></script>
+<script src="scripts-v1.3.js"></script>
 <script>
     //-- ==================================================================================================
-    //-- SITE BEHAVIOR | VERSION 1.2
-    //-- OVERVIEW: Build the tool library from scripts-v1.2.js; open every link in a new tab.
+    //-- SITE BEHAVIOR | VERSION 1.3
+    //-- OVERVIEW: Build the tool library from scripts-v1.3.js; keep tool and project links in the current tab.
     //-- FUNCTION OUTLINE: make, makeFact, makeItem, buildDownloads.
-    //-- NOTES: Maintain download information in scripts-v1.2.js. No external runtime is required.
+    //-- NOTES: Maintain download information in scripts-v1.3.js. No external runtime is required.
     //-- ==================================================================================================
 
     //-- make an element with a class and, optionally, text
     const make = (tag, className, text) => {
         const element = document.createElement(tag);
-
-        if (tag === 'a') {
-            element.target = '_blank';
-            element.rel    = 'noopener noreferrer';
-        }
 
         if (className) element.className = className;
         if (text) element.textContent = text;

@@ -1,8 +1,8 @@
 //========================================================================================================
-//-- MARVELOUS MARKDOWN IMPORTER SHOWCASE | VERSION 1.1
+//-- MARVELOUS MARKDOWN IMPORTER SHOWCASE | VERSION 1.2
 //-- OVERVIEW: Browse six feature images and inspect a screenshot in an accessible native dialog.
 //-- FUNCTION OUTLINE: showSlide, setZoom, openLightbox; side controls, thumbnails, keyboard, and touch.
-//-- NOTES: No automatic playback. Without JavaScript, images remain ordinary new-tab links.
+//-- NOTES: No automatic playback. Without JavaScript, images remain ordinary same-tab links.
 //========================================================================================================
 
 (() => {
