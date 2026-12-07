@@ -1,0 +1,48 @@
+/* Document & GREP Report project page | Version 1.0
+   Use the shared site palette. Keep screenshots at their original proportions. */
+.project-hero { background: var(--panel); color: var(--sheet); padding: 4.5rem 0 3.5rem; border-bottom: 5px solid var(--yellow); }
+.project-hero .eyebrow { color: var(--yellow); }
+.project-hero h1 { font-size: clamp(3.5rem, 8vw, 6.5rem); text-transform: none; line-height: 1; }
+.project-hero h1 span { color: var(--yellow); }
+.project-lead { font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.3; margin: 1.75rem 0 1rem; }
+.project-description { color: var(--panel-text); max-width: 43rem; margin: 0; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-top: 2rem; }
+.project-hero a:focus-visible { outline-color: var(--yellow); }
+.project-facts { display: flex; flex-wrap: wrap; list-style: none; gap: .6rem 1.6rem; padding: 0; margin: 1.75rem 0 0; color: var(--panel-text); font-size: .9rem; }
+.features { padding-top: 3.5rem; padding-bottom: 2rem; }
+.features .eyebrow, .section-heading .eyebrow, .workflow .eyebrow, .resources .eyebrow { margin-bottom: .6rem; }
+.feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; }
+.feature-grid article { border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+.feature-grid h3 { font-size: 1.35rem; }
+.feature-grid p { margin: .6rem 0 0; color: var(--soft); }
+.showcase { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.section-heading { display: flex; justify-content: space-between; gap: 2rem; align-items: end; margin-bottom: 1.5rem; }
+.section-heading h2 { margin: 0; }
+.section-heading > p { max-width: 23rem; margin: 0; color: var(--soft); }
+figure { margin: 0 0 2rem; }
+.image-link { display: block; border: 1px solid var(--rule); border-radius: 4px 4px 0 0; overflow: hidden; }
+.image-link img { display: block; width: 100%; height: auto; }
+.image-link:hover { outline: 2px solid var(--orange); }
+figcaption { background: var(--sheet); padding: 1.5rem 1.75rem; border: 1px solid var(--rule); border-top: 0; }
+figcaption h3 { font-size: 1.4rem; }
+figcaption p { margin: .5rem 0 0; color: var(--soft); }
+.workflow, .resources { border-top: 1px solid var(--rule); padding-top: 2.5rem; padding-bottom: 3rem; display: grid; grid-template-columns: 1fr 1.25fr; gap: 3rem; }
+.workflow p, .resources p { color: var(--soft); }
+.steps { margin: 0; padding-left: 1.5rem; }
+.steps li { margin-bottom: 1.5rem; padding-left: .5rem; }
+.steps li::marker { color: var(--orange); font-weight: 600; }
+.steps p { margin: .4rem 0 0; }
+.resource-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-content: start; }
+.resource-links a { display: flex; flex-direction: column; gap: .4rem; padding: 1.25rem; background: var(--sheet); border: 1px solid var(--rule); text-decoration: none; }
+.resource-links a:hover { border-color: var(--blue); }
+.resource-links strong { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
+.resource-links span { color: var(--soft); font-size: .9rem; }
+.bottom-download { padding-bottom: 3.5rem; }
+@media (max-width: 46rem) {
+    .project-hero { padding: 3rem 0 2.5rem; }
+    .section-heading { display: block; }
+    .section-heading > p { margin-top: 1rem; }
+    .feature-grid, .workflow, .resources, .resource-links { grid-template-columns: minmax(0, 1fr); }
+    .workflow, .resources { gap: 1rem; }
+    figcaption { padding: 1.25rem; }
+}
