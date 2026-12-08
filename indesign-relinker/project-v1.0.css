@@ -1,0 +1,29 @@
+/* InDesign Relinker project page | Version 1.0
+   Overview: Present the four annotated workflow images using the shared site palette.
+   Notes: Preserve image proportions and allow each original to open at full size. */
+.relinker-showcase .showcase-intro {
+    margin: 0 0 1.5rem;
+    color: var(--soft);
+}
+.relinker-showcase figure {
+    margin: 0 0 2.5rem;
+}
+.relinker-showcase .image-link {
+    display: block;
+    border: 1px solid var(--rule);
+}
+.relinker-showcase .image-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.relinker-showcase figcaption {
+    padding-top: 1rem;
+}
+.relinker-showcase figcaption h3 {
+    font-size: 1.4rem;
+}
+.relinker-showcase figcaption p {
+    margin: .5rem 0 0;
+    color: var(--soft);
+}
