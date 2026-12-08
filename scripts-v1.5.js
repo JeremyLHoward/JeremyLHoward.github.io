@@ -36,6 +36,17 @@ const downloadGroups = [
                 "updated": "2026-12-06"
             },
             {
+                "name": "InDesign Relinker",
+                "description": "Find and relink missing files across one or all open InDesign documents, with subfolder searches, duplicate-match review, and saved search limits.",
+                "madeFor": "InDesign (ExtendScript)",
+                "platforms": "macOS and Windows",
+                "version": "2.0.0",
+                "updated": "2026-12-08",
+                "page": "indesign-relinker/index.html",
+                "download": "https://github.com/JeremyLHoward/InDesign-Relinker/releases/latest",
+                "details": ""
+            },
+            {
                 "name": "Document & GREP Report",
                 "description": "Explore an InDesign document’s GREP styles, character formatting, and document inventory in a searchable, self-contained HTML report.",
                 "madeFor": "InDesign",
