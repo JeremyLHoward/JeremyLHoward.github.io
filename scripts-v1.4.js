@@ -44,15 +44,6 @@ const downloadGroups = [
                 "details": ""
             },
             {
-                "name": "Copy Nested GREP Styles",
-                "description": "Copies nested and GREP styles from one paragraph style to another. (Replace this with your own description.)",
-                "madeFor": "InDesign",
-                "platforms": "macOS and Windows",
-                "version": "",
-                "download": "https://github.com/JeremyLHoward/Public-Scripts",
-                "details": ""
-            },
-            {
                 "name": "Copy and Paste GREP Styles",
                 "description": "Copy selected GREP styles from one paragraph style to multiple paragraph styles in the current InDesign document.",
                 "madeFor": "InDesign (ExtendScript)",
