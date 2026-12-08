@@ -67,6 +67,17 @@ const downloadGroups = [
                 "download": "https://github.com/JeremyLHoward/Copy-Paste-GREP-Styles/releases/latest",
                 "details": "",
                 "updated": "2026-12-08"
+            },
+            {
+                "name": "Copy-Paste Table Column Widths",
+                "description": "Copy column widths from one InDesign table and paste them onto another, within a document or across documents.",
+                "madeFor": "InDesign (ExtendScript)",
+                "platforms": "macOS and Windows",
+                "version": "1.0.0",
+                "updated": "2026-12-08",
+                "page": "copy-paste-table-column-widths/index.html",
+                "download": "https://github.com/JeremyLHoward/Copy-Paste-Table-Column-Widths/releases/latest",
+                "details": ""
             }
         ]
     },
