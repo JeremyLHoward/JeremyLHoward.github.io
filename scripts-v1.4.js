@@ -51,6 +51,16 @@ const downloadGroups = [
                 "version": "",
                 "download": "https://github.com/JeremyLHoward/Public-Scripts",
                 "details": ""
+            },
+            {
+                "name": "Copy and Paste GREP Styles",
+                "description": "Copy selected GREP styles from one paragraph style to multiple paragraph styles in the current InDesign document.",
+                "madeFor": "InDesign (ExtendScript)",
+                "platforms": "macOS and Windows",
+                "version": "1.0.0",
+                "page": "copy-paste-grep-styles/index.html",
+                "download": "https://github.com/JeremyLHoward/Copy-Paste-GREP-Styles/releases/latest",
+                "details": ""
             }
         ]
     },
