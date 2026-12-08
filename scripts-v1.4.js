@@ -60,12 +60,12 @@ const downloadGroups = [
         "items": [
             {
                 "name": "ES3 Polyfills for ExtendScript",
-                "description": "Adds the modern JavaScript methods that ExtendScript is missing, so scripts can use them safely.",
+                "description": "Adds array methods and JSON.parse, JSON.stringify, and JSON.load to ExtendScript, including JSON shim v4.",
                 "madeFor": "ExtendScript",
                 "platforms": "Any Adobe app",
-                "version": "",
-                "download": "https://github.com/JeremyLHoward/extendscript-es3-polyfills",
-                "details": ""
+                "version": "1.0.0",
+                "download": "https://github.com/JeremyLHoward/extendscript-es3-polyfills/releases/latest",
+                "details": "https://github.com/JeremyLHoward/extendscript-es3-polyfills#readme"
             }
         ]
     }
