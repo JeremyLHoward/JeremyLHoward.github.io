@@ -1,0 +1,42 @@
+/* Jeremy Howard | Ko-fi support links | Version 1.1
+   Match the existing site palette and wrap the invitation on narrow screens. */
+
+.support-section {
+    padding: 2.5rem 0;
+    border-top: 1px solid var(--rule);
+    background: var(--sheet);
+}
+
+.support-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem 2rem;
+}
+
+.support-row h2 {
+    margin-bottom: .65rem;
+}
+
+.support-row p {
+    margin: 0;
+    color: var(--soft);
+}
+
+.support-row .button {
+    flex-shrink: 0;
+}
+
+.tip-note {
+    flex-basis: 100%;
+    width: 100%;
+    margin: 0;
+    color: var(--soft);
+    font-size: .95rem;
+    font-weight: 400;
+}
+
+.tip-note a {
+    color: var(--blue);
+}
