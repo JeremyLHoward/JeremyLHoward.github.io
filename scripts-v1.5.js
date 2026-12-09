@@ -30,10 +30,10 @@ const downloadGroups = [
                 "description": "Imports a Markdown file as real, styled InDesign text: native tables, lists, footnotes, hyperlinks, a table of contents, and color emoji.",
                 "madeFor": "InDesign",
                 "platforms": "macOS and Windows",
-                "version": "1.0.0",
+                "version": "1.0.1",
                 "download": "https://github.com/JeremyLHoward/Marvelous-Markdown-Importer/releases/latest",
                 "details": "https://github.com/JeremyLHoward/Marvelous-Markdown-Importer#readme",
-                "updated": "2026-12-06"
+                "updated": "2026-12-09"
             },
             {
                 "name": "InDesign Relinker",
