@@ -62,11 +62,11 @@ const downloadGroups = [
                 "description": "Copy selected GREP styles from one paragraph style to multiple paragraph styles in the current InDesign document.",
                 "madeFor": "InDesign (ExtendScript)",
                 "platforms": "macOS and Windows",
-                "version": "1.0.0",
+                "version": "1.0.1",
                 "page": "copy-paste-grep-styles/index.html",
                 "download": "https://github.com/JeremyLHoward/Copy-Paste-GREP-Styles/releases/latest",
                 "details": "",
-                "updated": "2026-12-08"
+                "updated": "2026-12-09"
             },
             {
                 "name": "Copy-Paste Table Column Widths",
