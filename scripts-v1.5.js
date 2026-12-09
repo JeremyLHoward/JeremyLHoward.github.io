@@ -51,7 +51,7 @@ const downloadGroups = [
                 "description": "Explore an InDesign document’s GREP styles, character formatting, and document inventory in a searchable, self-contained HTML report.",
                 "madeFor": "InDesign",
                 "platforms": "macOS and Windows",
-                "version": "1.0.1",
+                "version": "1.0.2",
                 "updated": "2026-12-09",
                 "page": "document-and-grep-report/index.html",
                 "download": "https://github.com/JeremyLHoward/Document-and-GREP-Report/releases/latest",
