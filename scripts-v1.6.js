@@ -1,5 +1,5 @@
 //-- ======================================================================================================
-//-- THE LIST OF DOWNLOADS | VERSION 1.5
+//-- THE LIST OF DOWNLOADS | VERSION 1.6
 //-- OVERVIEW: Maintain tool information and optional project-page links.
 //-- FUNCTION OUTLINE: None; downloadGroups supplies the home-page data.
 //-- NOTES: Tool links open in the current tab; the header social links open new tabs.
@@ -14,7 +14,7 @@
 //   version      optional; leave as '' to show nothing
 //   updated      last published script update, YYYY-MM-DD; omit when unknown
 //   download     the address the Download button opens
-//   page         optional; a project page, such as marvelous-markdown-importer/index.html
+//   page         optional; a project page, such as indesign-relinker/index.html
 //   details      optional; the address of a readme, guide, or repository; leave as '' for no link
 //
 //-- To host a file on this site, put it in the "downloads" folder and use an address
@@ -24,17 +24,6 @@ const downloadGroups = [
     {
         "title": "InDesign scripts",
         "items": [
-            {
-                "name": "Marvelous Markdown Importer",
-                "page": "marvelous-markdown-importer/index.html",
-                "description": "Imports a Markdown file as real, styled InDesign text: native tables, lists, footnotes, hyperlinks, a table of contents, and color emoji.",
-                "madeFor": "InDesign",
-                "platforms": "macOS and Windows",
-                "version": "1.0.1",
-                "download": "https://github.com/JeremyLHoward/Marvelous-Markdown-Importer/releases/latest",
-                "details": "https://github.com/JeremyLHoward/Marvelous-Markdown-Importer#readme",
-                "updated": "2026-12-09"
-            },
             {
                 "name": "InDesign Relinker",
                 "description": "Find and relink missing files across one or all open InDesign documents, with subfolder searches, duplicate-match review, and saved search limits.",
