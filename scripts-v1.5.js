@@ -93,6 +93,17 @@ const downloadGroups = [
                 "download": "https://github.com/JeremyLHoward/extendscript-es3-polyfills/releases/latest",
                 "details": "https://github.com/JeremyLHoward/extendscript-es3-polyfills#readme",
                 "updated": "2026-12-08"
+            },
+            {
+                "name": "ScriptUI Image Encoder",
+                "description": "Turn PNG and JPEG images into named, self-contained ExtendScript image strings, with readable source code and four sample images to try.",
+                "madeFor": "InDesign (ExtendScript / ScriptUI)",
+                "platforms": "macOS and Windows",
+                "version": "1.0.0",
+                "updated": "2026-12-09",
+                "page": "scriptui-image-encoder/index.html",
+                "download": "https://github.com/JeremyLHoward/ScriptUI-Image-Encoder/releases/latest",
+                "details": ""
             }
         ]
     }
