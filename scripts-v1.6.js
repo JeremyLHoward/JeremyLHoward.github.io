@@ -47,17 +47,6 @@ const downloadGroups = [
                 "details": ""
             },
             {
-                "name": "Copy and Paste GREP Styles",
-                "description": "Copy selected GREP styles from one paragraph style to multiple paragraph styles in the current InDesign document.",
-                "madeFor": "InDesign (ExtendScript)",
-                "platforms": "macOS and Windows",
-                "version": "1.0.3",
-                "page": "copy-paste-grep-styles/index.html",
-                "download": "https://github.com/JeremyLHoward/Copy-Paste-GREP-Styles/releases/latest",
-                "details": "",
-                "updated": "2026-12-09"
-            },
-            {
                 "name": "Copy-Paste Table Column Widths",
                 "description": "Copy column widths from one InDesign table and paste them onto another, within a document or across documents.",
                 "madeFor": "InDesign (ExtendScript)",
@@ -92,6 +81,17 @@ const downloadGroups = [
                 "updated": "2026-12-09",
                 "page": "scriptui-image-encoder/index.html",
                 "download": "https://github.com/JeremyLHoward/ScriptUI-Image-Encoder/releases/latest",
+                "details": ""
+            },
+            {
+                "name": "Copy and Paste GREP Styles",
+                "description": "Copy selected GREP rules to multiple paragraph styles within one InDesign document or between open documents.",
+                "madeFor": "InDesign (ExtendScript)",
+                "platforms": "macOS and Windows",
+                "version": "1.1.4",
+                "updated": "2026-12-10",
+                "page": "copy-paste-grep-styles/index.html",
+                "download": "https://github.com/JeremyLHoward/Copy-Paste-GREP-Styles/releases/latest",
                 "details": ""
             }
         ]
